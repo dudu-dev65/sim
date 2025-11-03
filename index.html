@@ -1,20 +1,53 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pr-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Duurger</title>
+    <title>HaMbuRguER</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
      <header>
         <a href="/">
             <img src="logo.png">
-
         </a>
-        <a href="javascript:;">
+
+        <a>
             <img src="menu.png">
         </a>
+
+
+        <a href="javascript:mostramenu();"class="fecharMenu">x</a>
+        
+        <nav id="menu" class="">
+            <ul>
+                <li><a href="">Inicio</a></li>
+                <li><a href="">Lanches</a></li>
+                <li><a href="">Bebidas</a></li>
+                <li><a href="">combos</a></li>
+            </ul>
+        </nav>
+        <script>
+
+
+            function mostramenu() {
+                const menu = document.getElementById('menu');        
+                menu.classList.toggle('ativo');
+            }
+        </script>
+
      </header>
+     <main>
+        <div class="container">
+            <div class="destaque">
+                <img src="">
+                <div class="links">
+                    <a href="">Combo especial</a>
+                    <a href="">Combo Kids</a>
+                </div>
+            </div>
+        </div>
+     </main>
     
 </body>
 </html>
